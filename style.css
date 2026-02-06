@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background-color: black;
+}
+#nav {
+  padding: 1vw;
+  display: flex;
+  justify-content: space-around;
+  gap: 10vw;
+}
+#cursor-logo {
+  height: 1.5vw;
+  width: auto;
+}
+#nav-section-2 {
+  color: white;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 2.5vw;
+}
+#nav-section-3 {
+  display: flex;
+  gap: 0.5vw;
+}
+#nav-section-3 button {
+  border-radius: 2vw;
+  padding: 0.4vw 0.8vw;
+}
+#nav-section-3-button1 {
+  background-color: black;
+  border: 0.1vw solid rgba(255, 255, 255, 0.3);
+}
+#nav-section-3-button2 {
+  color: black;
+}
+.nav-items:hover{
+  cursor: pointer;
+}
+#hero-section-part-1 {
+  margin: 6vw 7vw;
+}
+#hero-section-part-1 button {
+  margin: 2vw 0;
+  display: flex;
+  align-items: center;
+  font-size: large;
+  border-radius: 2vw;
+  padding: 0.5vw 1vw;
+}
+#hero-section-part-1 button:hover {
+  cursor: pointer;
+}
+#hero-section-part-1 button {
+  color: black;
+}
+#hero-section-part-2 img{
+  width: 84vw;
+  height: auto;
+}
+#hero-section-part-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#hero-section-part-2-div-2 div {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 2vw;
+  border-radius: 0.2vw;
+}
+#hero-section-part-2-div-2 div img {
+  width: 5vw;
+  height: auto;
+}
+#hero-section-part-2-div-2 {
+  display: flex;
+  justify-content: space-around;
+  gap: 0.6vw;
+  align-items: center;
+}
